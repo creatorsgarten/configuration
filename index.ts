@@ -105,6 +105,7 @@ websiteMaintainer('chayapatr')
 websiteMaintainer('SaltyAom')
 websiteMaintainer('wit03')
 websiteMaintainer('jukbot')
+websiteMaintainer('RealNattawattHongthong')
 grantAdmin('creatorsgarten.org', websiteMaintainer)
 grantAdmin('grtn.org', websiteMaintainer)
 
@@ -124,6 +125,7 @@ eventOrganizer('rayriffy')
 eventOrganizer('SaltyAom')
 eventOrganizer('ptteerat')
 eventOrganizer('jukbot')
+eventOrganizer('RealNattawattHongthong')
 grantWriteAccess('discussions', eventOrganizer)
 
 // Hacktoberfest Museum maintainers
@@ -150,6 +152,7 @@ vodTeam('dtinth')
 vodTeam('rayriffy')
 vodTeam('wiput1999')
 vodTeam('jukbot')
+vodTeam('RealNattawattHongthong')
 grantWriteAccess('videos', vodTeam)
 
 // bosf23 team
